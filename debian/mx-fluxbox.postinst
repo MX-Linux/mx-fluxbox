@@ -18,6 +18,10 @@ if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remov
         volumeicon-alsa \
         policykit-1-gnome \
         tint2 || :
+        
+        #one time date change for MX-25.4
+        sed -i 's/MX-25\.4_fluxbox_x64 Infinity December 13, 2026/MX-25.4_fluxbox_x64 December 20, 2026/g' /etc/mx-version
+
 fi
 
 
