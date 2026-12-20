@@ -22,7 +22,7 @@ export QT_PLATFORMTHEME=gtk2
 export QT_PLATFORM_PLUGIN=gtk2
 
 # mx-welcome if configured to autostart
-if [ -e $HOME/.config/autostart/mx-welcome.desktop ]; then
+if [ -e $HOME/.config/autostart/mx-welcome-once.desktop ]; then
 # launch mx-welcome
 (sleep 5; /usr/bin/mx-welcome) &
 fi
